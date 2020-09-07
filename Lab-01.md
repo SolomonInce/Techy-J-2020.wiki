@@ -1,4 +1,4 @@
-Some stuff# General
+# General
 My network for the firewall is set up as the following.
 
 WAN -> 10.0.17.116/24

@@ -9,13 +9,13 @@ After connecting the firewall to the WAN, I was able to ping outside networks.
 
 When setting up the connections on the workstation I had to find my way through the network settings and set the following:
 
--Check "Use the following IP address"
--IP Address:            10.0.5.3
--Subnet Mask:           255.255.255.0
--Default Gateway:       10.0.5.2
--Check "Use the following DNS server addresses:
--Preferred DNS server:  10.0.5.2
--Alt DNS sever:         Blank
+`-Check "Use the following IP address"`
+`-IP Address:            10.0.5.3`
+`-Subnet Mask:           255.255.255.0`
+`-Default Gateway:       10.0.5.2`
+`-Check "Use the following DNS server addresses:`
+`-Preferred DNS server:  10.0.5.2`
+`-Alt DNS sever:         Blank`
 
 
 ## Notes

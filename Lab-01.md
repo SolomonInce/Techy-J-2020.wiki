@@ -7,6 +7,17 @@ LAN -> 10.0.5.2/24
 To do this I navigated through _Pfsense_ to configure the network adapters as well as to set the addressing accordingly.
 After connecting the firewall to the WAN, I was able to ping outside networks.
 
+When setting up the connections on the workstation I had to find my way through the network settings and set the following:
+
+-Check "Use the following IP address"
+-IP Address:            10.0.5.3
+-Subnet Mask:           255.255.255.0
+-Default Gateway:       10.0.5.2
+-Check "Use the following DNS server addresses:
+-Preferred DNS server:  10.0.5.2
+-Alt DNS sever:         Blank
+
+
 ## Notes
 I had a lot of trouble with this assignment in the realm of configuration. At some point through the assignment I lost internet connection "randomly" only to have to reconnect later for some unforeseen reason, likely my own doing though. So much so that I had to reset the NIC on the workstation, still to no avail.
 

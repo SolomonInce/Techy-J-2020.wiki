@@ -1,1 +1,1 @@
-SYS-255
+The far right bar will have the tech journals, with this page filling out with them over time as well.
